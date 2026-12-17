@@ -1,0 +1,43 @@
+{
+  "component_rates_usd_per_hour": {
+    "per_vcpu": 0.04536,
+    "per_gib_memory": 0.01458,
+    "per_gib_disk_after_first": 0.000144
+  },
+  "sizes": {
+    "extra_small": {
+      "running_usd_per_hour": 0.05994,
+      "paused_usd_per_month": 0.0,
+      "breakeven_idle_gap_s": 2.72
+    },
+    "small": {
+      "running_usd_per_hour": 0.07466,
+      "paused_usd_per_month": 0.1037,
+      "breakeven_idle_gap_s": 2.72
+    },
+    "medium": {
+      "running_usd_per_hour": 0.14918,
+      "paused_usd_per_month": 0.1037,
+      "breakeven_idle_gap_s": 2.72
+    },
+    "large": {
+      "running_usd_per_hour": 0.29822,
+      "paused_usd_per_month": 0.1037,
+      "breakeven_idle_gap_s": 2.72
+    }
+  },
+  "pause_resume_cycle_usd_small": 5.6e-05,
+  "pause_resume_1000_cycles_usd_small": 0.0564,
+  "agent_day_small_40x60s_work_9min_waits": {
+    "stay_running_usd": 0.4866,
+    "pause_between_usd": 0.0528,
+    "ratio": 9.21
+  },
+  "start_overhead_share": {
+    "1s_job": 0.0975,
+    "5s_job": 0.0211,
+    "30s_job": 0.0036,
+    "60s_job": 0.0018
+  },
+  "short_jobs_10000x5s_small_usd": 1.0594
+}
